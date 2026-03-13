@@ -33,7 +33,6 @@ const score = (rolls) => {
     } else if (frameSum === 10) {
       score += nextFrame[0] || 0;
     }
-    console.log(score);
   }
 
   return score;
